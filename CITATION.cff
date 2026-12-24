@@ -1,0 +1,20 @@
+cff-version: 1.2.0
+message: "If you cite this 51-state US LLC bookkeeper and tax preparer dataset, please cite it as below."
+title: "2027 US Bookkeeper & Tax Preparer 51-State LLC Reference: UPL Rules, State LLC Tax Returns, S-Corp Elections & 1-Page Desk Chart"
+version: "2027.1"
+date-released: "2026-12-24"
+doi: "10.5281/zenodo.25589609"
+license: CC-BY-4.0
+url: "https://llcformation.cc/set-up-an-llc-for-a-client"
+repository-code: "https://github.com/founden-bot/llc-for-a-client-state-rules-2027"
+authors:
+  - name: "LLCformation.cc (O-mega Enterprise, Inc.)"
+keywords:
+  - US LLC
+  - bookkeeping
+  - tax preparation
+  - CPA
+  - unauthorized practice of law
+  - Form 2553
+  - S corporation
+  - state LLC tax return
