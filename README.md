@@ -1,6 +1,6 @@
 # Setting up an LLC for a client: what each state says about it, for 2027
 
-For US bookkeepers, CPAs and tax preparers whose client asks for an LLC. Four things for all 50 states and D.C.: what the state's own court, law or bar says about preparing legal papers for someone else, what the state charges, what it does with an S corporation election, and whose name and signature go on each form.
+For US bookkeepers, CPAs and tax preparers whose client asks for an LLC. Five things for all 50 states and D.C.: what the state's own court, law or bar says about preparing legal papers for someone else, what the state charges, which tax return it wants from the LLC itself, what it does with an S corporation election, and whose name and signature go on each form.
 
 **You can give the client the figures and do the tax forms. The client decides, checks the formation papers and signs them.** In Arkansas, Colorado, Connecticut, Florida, Georgia, Idaho, Iowa, Kentucky, Missouri, New Jersey, New York, North Carolina, Ohio, Oklahoma, Pennsylvania, Rhode Island, Texas, Washington and Wisconsin, a court, a law or the bar has spoken about the papers that form a company.
 
@@ -81,6 +81,28 @@ State fees only. A registered agent is extra when the client can't be their own.
 | [Wyoming](https://llcformation.cc/set-up-an-llc-for-a-client?state=wyoming&utm_source=github&utm_medium=readme&utm_campaign=llc-for-a-client-state) | $160 | $60 | Legal papers |
 
 **Company papers**: its court, law or bar speaks of the papers that form a company. **Legal papers**: a general rule on legal papers. **No papers**: a general rule on practicing law.
+
+## Which state tax return the LLC files
+
+With the IRS an LLC with one owner files nothing of its own: the profit goes on the owner's Form 1040. These 15 states still want a form from it. Every state, with the return for two or more owners and the state's own words, is in [llc-state-tax-return-2027.csv](llc-state-tax-return-2027.csv).
+
+| State | Form with one owner | Due |
+| --- | --- | --- |
+| Alabama | Form PPT (not every LLC) | April 15, the day of the owner's own federal return |
+| California | Form 568 | April 15 for an owner who files as a person |
+| Delaware | Gross receipts tax return | the last day of the month after each quarter |
+| District of Columbia | Form D-30 (not every LLC) | April 15 |
+| Hawaii | Form G-49 | April 20, after Forms G-45 during the year |
+| Kentucky | Form 725 | April 15 |
+| Nevada | Commerce tax return (not every LLC) | August 14, 45 days after the year that ends June 30 |
+| New Hampshire | Form NH-1040 (not every LLC) | April 15 |
+| New York | Form IT-204-LL | March 15 |
+| Ohio | Commercial activity tax return (not every LLC) | May 10, August 10, November 10 and February 10 |
+| Oregon | Form OR-CAT (not every LLC) | April 15 |
+| Rhode Island | Form RI-1065 | April 15 |
+| Tennessee | Form FAE170 | April 15 |
+| Texas | Public Information Report, Form 05-102 | May 15 |
+| Washington | Combined excise tax return (not every LLC) | April 15 for yearly filers, sooner for quarterly and monthly ones |
 
 ## If the client elects S corporation tax
 
