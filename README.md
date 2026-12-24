@@ -7,6 +7,7 @@ For US bookkeepers, CPAs and tax preparers whose client asks for an LLC. Five th
 - Pick the client's state, see what the client pays each way, and download a sheet to hand them: [LLCformation.cc/set-up-an-llc-for-a-client](https://llcformation.cc/set-up-an-llc-for-a-client?utm_source=github&utm_medium=readme&utm_campaign=llc-for-a-client)
 - One page to print: [Setting-Up-an-LLC-for-a-Client-2027-State-Chart.pdf](Setting-Up-an-LLC-for-a-Client-2027-State-Chart.pdf)
 - Every state's own words with the source page: [llc-for-a-client-state-rules-2027.csv](llc-for-a-client-state-rules-2027.csv)
+- Permanent Zenodo archive (DOI): [10.5281/zenodo.25589609](https://zenodo.org/records/25589609)
 
 ## Whose name, whose signature
 
