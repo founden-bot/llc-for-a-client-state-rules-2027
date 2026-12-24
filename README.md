@@ -19,6 +19,8 @@ For US bookkeepers, CPAs and tax preparers whose client asks for an LLC. Four th
 | 8832 (C corp) | The LLC | Every owner, or one they authorized |
 | 8822-B | The company, old and new person in charge | The client, or a CPA, EA or attorney with a signed 2848 |
 | 7004 | The company, as the IRS has it | Nobody |
+| W-8BEN | The worker abroad whom the client pays | The worker. The client keeps it |
+| 5472, 1120 | The LLC and its one foreign owner | The owner, and you as paid preparer |
 
 ## What each state charges
 
