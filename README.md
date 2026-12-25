@@ -33,7 +33,7 @@ State fees only. A registered agent is extra when the client can't be their own.
 | [Alaska](https://llcformation.cc/set-up-an-llc-for-a-client?state=alaska&utm_source=github&utm_medium=readme&utm_campaign=llc-for-a-client-state) | $300 | $50 | Legal papers |
 | [Arizona](https://llcformation.cc/set-up-an-llc-for-a-client?state=arizona&utm_source=github&utm_medium=readme&utm_campaign=llc-for-a-client-state) | $50 | $0 | Legal papers |
 | [Arkansas](https://llcformation.cc/set-up-an-llc-for-a-client?state=arkansas&utm_source=github&utm_medium=readme&utm_campaign=llc-for-a-client-state) | $195 | $150 | Company papers |
-| [California](https://llcformation.cc/set-up-an-llc-for-a-client?state=california&utm_source=github&utm_medium=readme&utm_campaign=llc-for-a-client-state) | $900 | $810 | Legal papers |
+| [California](https://llcformation.cc/set-up-an-llc-for-a-client?state=california&utm_source=github&utm_medium=readme&utm_campaign=llc-for-a-client-state) | $500 | $810 | Legal papers |
 | [Colorado](https://llcformation.cc/set-up-an-llc-for-a-client?state=colorado&utm_source=github&utm_medium=readme&utm_campaign=llc-for-a-client-state) | $75 | $25 | Company papers |
 | [Connecticut](https://llcformation.cc/set-up-an-llc-for-a-client?state=connecticut&utm_source=github&utm_medium=readme&utm_campaign=llc-for-a-client-state) | $200 | $80 | Company papers |
 | [Delaware](https://llcformation.cc/set-up-an-llc-for-a-client?state=delaware&utm_source=github&utm_medium=readme&utm_campaign=llc-for-a-client-state) | $510 | $400 | Legal papers |
