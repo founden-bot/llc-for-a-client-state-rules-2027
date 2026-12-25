@@ -56,7 +56,7 @@ State fees only. A registered agent is extra when the client can't be their own.
 | [Mississippi](https://llcformation.cc/set-up-an-llc-for-a-client?state=mississippi&utm_source=github&utm_medium=readme&utm_campaign=llc-for-a-client-state) | $50 | $0 | Legal papers |
 | [Missouri](https://llcformation.cc/set-up-an-llc-for-a-client?state=missouri&utm_source=github&utm_medium=readme&utm_campaign=llc-for-a-client-state) | $50 | $0 | Company papers |
 | [Montana](https://llcformation.cc/set-up-an-llc-for-a-client?state=montana&utm_source=github&utm_medium=readme&utm_campaign=llc-for-a-client-state) | $55 | $20 | Legal papers |
-| [Nebraska](https://llcformation.cc/set-up-an-llc-for-a-client?state=nebraska&utm_source=github&utm_medium=readme&utm_campaign=llc-for-a-client-state) | $140* | $15 | Legal papers |
+| [Nebraska](https://llcformation.cc/set-up-an-llc-for-a-client?state=nebraska&utm_source=github&utm_medium=readme&utm_campaign=llc-for-a-client-state) | $137.50* | $12.50 | Legal papers |
 | [Nevada](https://llcformation.cc/set-up-an-llc-for-a-client?state=nevada&utm_source=github&utm_medium=readme&utm_campaign=llc-for-a-client-state) | $575 | $350 | Legal papers |
 | [New Hampshire](https://llcformation.cc/set-up-an-llc-for-a-client?state=new-hampshire&utm_source=github&utm_medium=readme&utm_campaign=llc-for-a-client-state) | $204 | $102 | Legal papers |
 | [New Jersey](https://llcformation.cc/set-up-an-llc-for-a-client?state=new-jersey&utm_source=github&utm_medium=readme&utm_campaign=llc-for-a-client-state) | $175 | $75 | Company papers |
