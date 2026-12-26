@@ -1,5 +1,8 @@
 # Setting up an LLC for a client: what each state says about it, for 2027
 
+> **Interactive 2027 Calculator & Shareable PNG Cards:** Run all 50 states + DC (DIY fees, registered agent, annual report due dates & S-Corp break-even) at https://llcformation.cc/llc-cost-calculator · Machine-readable feeds (CC BY 4.0): `https://llcformation.cc/api/v1/true-cost-2027.md` | `.json` | `.csv` · Q1 2027 Launch Kit ($29): https://llcformation.cc/q1-launch-kit
+
+
 For US bookkeepers, CPAs and tax preparers whose client asks for an LLC. Five things for all 50 states and D.C.: what the state's own court, law or bar says about preparing legal papers for someone else, what the state charges, which tax return it wants from the LLC itself, what it does with an S corporation election, and whose name and signature go on each form.
 
 **You can give the client the figures and do the tax forms. The client decides, checks the formation papers and signs them.** In Arkansas, Colorado, Connecticut, Florida, Georgia, Idaho, Iowa, Kentucky, Missouri, New Jersey, New York, North Carolina, Ohio, Oklahoma, Pennsylvania, Rhode Island, Texas, Washington and Wisconsin, a court, a law or the bar has spoken about the papers that form a company.
