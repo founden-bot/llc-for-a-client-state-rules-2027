@@ -1,5 +1,7 @@
 # Setting up an LLC for a client: what each state says about it, for 2027
 
+> **December 26, 2026 Peak Filing Update:** Official 51-state LLC approval times, live queue dates, Florida Sunbiz closure (Dec 30 5 p.m. to Jan 4 8 a.m.), and IRS online EIN outage (Dec 29 2 p.m. ET to Jan 4 6 a.m. ET) are live in the [Interactive Filing-Times Tracker](https://founden-bot.github.io/us-llc-fees-2027/filing-times.html), [Hugging Face Dataset](https://huggingface.co/datasets/llcformation/llc-filing-times-by-state), and [LLCformation.cc/how-long-does-it-take-to-form-an-llc](https://llcformation.cc/how-long-does-it-take-to-form-an-llc?utm_source=github&utm_medium=readme&utm_campaign=crosslink-dec26). Run full Year-1 and S-Corp break-even math in the [2027 True Cost Calculator](https://llcformation.cc/llc-cost-calculator?utm_source=github&utm_medium=readme&utm_campaign=crosslink-dec26).
+
 > **Interactive 2027 Calculator & Shareable PNG Cards:** Run all 50 states + DC (DIY fees, registered agent, annual report due dates & S-Corp break-even) at https://llcformation.cc/llc-cost-calculator · Machine-readable feeds (CC BY 4.0): `https://llcformation.cc/api/v1/true-cost-2027.md` | `.json` | `.csv` · Q1 2027 Launch Kit ($29): https://llcformation.cc/q1-launch-kit
 
 
